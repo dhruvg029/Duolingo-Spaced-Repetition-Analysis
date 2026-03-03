@@ -25,7 +25,11 @@ Do speakers of various native tongues face equivalent challenges while learning 
   <img src = "https://github.com/dhruvg029/Duolingo-Spaced-Repetition-Analysis/blob/main/heatmap.png" height = 450 width = 450>
 </p>
 
-- The heatmap shows the comparison of users with different native languages learning English with respect to the grammatical tags.
+- The heatmap shows the comparison of users with different native languages learning English with respect to the grammatical tags (Refer to [Apertium](https://wiki.apertium.org/wiki/List_of_symbols) for knowing different tags).
 - Although for 1 language, some respective grammar areas are easy to learn, but for the others it's quite difficult.
 - More negative the coefficient, more difficulty in learning words which come under the respective grammar tag.
 - Can help in creating a **customized learning experience** for different native languages.
+
+<p align = "center">
+  <img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/e622a614-afaa-4556-bcd2-138745803c66" />
+</p>
